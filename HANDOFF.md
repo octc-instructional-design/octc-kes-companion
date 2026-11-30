@@ -9,13 +9,14 @@ Website: https://octc-instructional-design.github.io/octc-kes-companion/
 Read PROJECT_GUIDE.md, EDITORIAL_GUIDE.md, CONTENT_MAP.md, CHANGELOG.md, index.html and style.css before editing. Initial site and styling were previously committed; verify deployed appearance. README contains public site link.
 
 ## Design and editorial direction
-Chalkboard green, subtle original texture, white OCTC logo, restrained gold, warm ivory reading surfaces; no blue. Kalam Bold for major headings, clean sans-serif for body and navigation. Current logo references stephs-stuff/steph-ai-style assets; font uses Google Fonts with fallback. Verify logo rendering and accessibility. Numbered expandable sidebar desired; verify implementation. Avoid gimmicks, distressed text, slogans, forced contrasts and excessive lists. Respect faculty expertise and workload; explain rationale, realistic alternatives and Blackboard Ultra implementation. Distinguish requirements from recommendations and evaluation of courses from evaluation of instructors.
+Chalkboard green, subtle original texture, white OCTC logo, restrained gold, warm ivory reading surfaces; no blue. Kalam Bold for major headings, clean sans-serif for body and navigation. Logo repair remains pending: main has an inline image that renders poorly; user supplied official Owensboro Logos 2026 archive. Inspect reversed transparent asset before replacing. Font uses Google Fonts with fallback. Verify logo rendering and accessibility. Numbered expandable sidebar desired; verify implementation. Avoid gimmicks, distressed text, slogans, forced contrasts and excessive lists. Respect faculty expertise and workload; explain rationale, realistic alternatives and Blackboard Ultra implementation. Distinguish requirements from recommendations and evaluation of courses from evaluation of instructors.
 
 ## Proposed chapter map
 00 Welcome; 01 Getting Started with KES; 02 Understanding the Standards; 03 Course Design & Improvement; 04 Examples & Demonstrations; 05 Regular & Substantive Interaction; 06 KOLA Review Process; 07 Reviewer Learning Lab.
 RSI chapter and renumbering proposed, not yet implemented. Preserve existing navigation links or redirect them when changing structure.
 
 ## Source inventory
+- KCTCS Administrative Policy 3.7 — Regular and Substantive Interaction Policy, effective February 25, 2026, next review by February 25, 2029. Supplied file Regular and Substantive Interaction Policy 09222026.pdf, 3 pages; inspected. See RSI_FRAMEWORK.md.
 - Kim Calebs, The KCTCS Essential Standards: A Quality Guide for Teaching Online, Download Edition November 2022, 124 PDF pages. All 21 standards, explanations and implementation guidance. Printed pp. 7–9 list standards. Confirm latest edition with KCTCS. Do not publicly redistribute full manual without permission.
 - OCTC KOLA Course Review Form, KOLA Training PowerPoint, KOLA Reviewer Workbook, KES Quick Checklist (uploaded in prior conversation). Reopen originals before adapting; verify availability in new chat/project.
 - Existing octc-kes-faculty-guide README: selectively reuse, do not edit.
@@ -23,6 +24,9 @@ RSI chapter and renumbering proposed, not yet implemented. Preserve existing nav
 - Official KCTCS resource: https://kctcs.sharepoint.com/sites/KCTCSOnline/SitePages/KCTCS-Essential-Standards.aspx
 - Video playlist: https://www.youtube.com/playlist?list=PLskwdCVyg-yBLZ-Itcx4ofJuz2Rh1hkGg
 Keep official wording, official guidance, OCTC operational interpretations and optional recommendations distinct. Cite manual printed pages. Source files have not been copied into this public repository.
+
+## Current working documents
+Draft branch: draft/standards-crosswalk-spring-2027; PR #1 remains unmerged. STANDARDS_CROSSWALK.md now captures all 21 standards and November 30 working decisions; RSI_FRAMEWORK.md contains policy and reviewer alignment; RESEARCH_AGENDA.md identifies pending research; CONTENT_MAP.md contains proposed architecture. These supersede older preliminary notes below where inconsistent. No site changes in this consolidation.
 
 ## Spring 2027 norming direction
 2.7: User open to broadening evaluated participation to include discussions and collaborative activities in light of RSI. Manual pp. 55–56 supports participation within individual activities. Proposed: shared evidence may satisfy 2.7 and 3.1; no duplicate rubric required; clarify applicability when participation is not graded.
@@ -33,7 +37,7 @@ Accessibility: OCTC minimum Ally 85% and no red indicators; distinguish local th
 Apply prospectively from Spring 2027 proposed; do not alter past outcomes. Maintain a dated norming decision register and confirm unresolved interpretations with user.
 
 ## RSI coaching
-User explicitly wants RSI coaching added: KES review provides an opportunity to look for evidence of RSI even though RSI is not itself one of the 21 KES standards. Proposed dedicated chapter and lightweight Spring pilot. Verify current federal regulations, KCTCS and OCTC policies before publication. Distinguish course design from actual delivery; future or unpopulated shells cannot establish delivery, and interactions may occur outside reviewer access. Do not equate recorded content, rubrics or contact information alone with RSI compliance. Observe planned and actual instructor interaction, substantive feedback, content-related responses, facilitated discussion, predictable opportunities and proactive monitoring/intervention. Proposed categories: evidence observed, opportunity for development, not observable. Separate RSI coaching from KES pass/fail and formal institutional compliance determinations. Reviewer observations and pilot procedures require user approval.
+User explicitly wants RSI coaching added: KES review provides an opportunity to look for evidence of RSI even though RSI is not itself one of the 21 KES standards. Dedicated chapter and separate reviewer observations. KCTCS Administrative Policy 3.7 verified in supplied PDF; Section VII explicitly connects KOLA review to suggested improvements for insufficient interaction. RSI is mandatory, not voluntary. Verify federal regulations and clarify Sections IV/V wording before publication. Distinguish course design from actual delivery; future or unpopulated shells cannot establish delivery, and interactions may occur outside reviewer access. Do not equate recorded content, rubrics or contact information alone with RSI compliance. Observe planned and actual instructor interaction, substantive feedback, content-related responses, facilitated discussion, predictable opportunities and proactive monitoring/intervention. Proposed V2 responses: yes, limited evidence, no evidence readily apparent, unable to determine; checkboxes and notes. Separate RSI coaching from KES pass/fail and formal institutional compliance determinations. Final reviewer interface and routing belong to KOLA V2.
 
 ## Development sequence
 1. Build standards crosswalk for all 21: official wording, manual pages, intent, guidance, OCTC interpretations, evidence, practical recommendations, RSI connections and unresolved decisions.
@@ -44,5 +48,5 @@ User explicitly wants RSI coaching added: KES review provides an opportunity to 
 6. Build gallery with accessible annotated screenshots, examples, templates, captioned videos (YuJa links/embeds), multiple acceptable approaches. No identifiable student or confidential reviewer records.
 Reviewer lab audience separation via lightweight shared password gate was discussed; not security for sensitive data. Do not publish confidential records or credentials. No Supabase for companion.
 
-## Next conversation
-Start a new chat inside KES/KOLA titled “KES in Practice — Companion Development.” Ask it to read this handoff and repository guides, verify current files and source access, then begin standards crosswalk. Do not assume project-level attachments are available. No operational workflow changes authorized by this handoff.
+## Next development pass
+Reconcile older crosswalk wording with November 30 decisions; verify sources and research 4.14 and third-party teaching first. Confirm remaining norming edge cases and policy wording; then build Chapter 02 and shared practice guides. Do not assume project attachments are available. No operational workflow changes authorized.
