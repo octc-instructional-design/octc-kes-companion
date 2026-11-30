@@ -301,7 +301,7 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 **Decision or verification item:** Pending: confirm what counts as actionable timestamped transcript when timestamps are not clickable.
 
-**November 30 working interpretation:** Research before finalizing minimum. Make lengthy materials navigable, not necessarily shorter. Consider chapters, meaningful timestamped transcripts, viewing guides, searchable transcripts and learner control. Standard playback controls alone and nonclickable timestamps remain open. No universal video-length rule.
+**November 30 agreed working interpretation:** Evaluate the overall pattern of required lengthy materials. An occasional unchaptered video in an otherwise navigable course may meet, with optional coaching; recurring unstructured lengthy materials may warrant NOT MET. Consider significance and instructional context, including an isolated essential resource presenting substantial barriers. No numeric exception quota or universal duration. Meaningful chapters, usable timestamped transcripts or viewing guides, and navigable document headings can support navigation. Clickability is not mandatory when navigation is reasonably usable. Standard controls alone generally do not address a recurring navigation problem. Research informs coaching, not the local tolerance for isolated imperfections.
 
 
 ### 4.15 — Media optimized for web delivery
