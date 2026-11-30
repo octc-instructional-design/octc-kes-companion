@@ -50,3 +50,7 @@ Reviewer lab audience separation via lightweight shared password gate was discus
 
 ## Next development pass
 Reconcile older crosswalk wording with November 30 decisions; verify sources and research 4.14 and third-party teaching first. Confirm remaining norming edge cases and policy wording; then build Chapter 02 and shared practice guides. Do not assume project attachments are available. No operational workflow changes authorized.
+
+
+## Deferred development strand — OCTC Instructional Design Brain (2026-11-30)
+Synthesize uploaded authoritative institutional, curriculum, accessibility, KES, RSI, Essential Skills, Appreciative Education and AI guidance into one AI-ready Markdown reference, with optional program and course context. Distinguish requirements, interpretations, recommendations and unresolved questions; retain source provenance. Pilot raw Markdown retrieval succeeded in institutional Copilot and Gemini according to user testing; HTML retrieval failed. Application, retention and other platforms remain untested. Keep this strand deferred until core companion content is developed. Next core priorities: dedicated RSI chapter, Teaching with Third-Party Platforms, Course Administration, reviewer guidance and source verification. Do not modify KOLA database or review portal.
