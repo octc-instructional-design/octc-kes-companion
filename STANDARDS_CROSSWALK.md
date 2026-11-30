@@ -2,14 +2,14 @@
 
 **KES in Practice · OCTC · prepared November 30, 2026 · Spring 2027 proposed guidance**
 
-> **Working material, not an approved review instrument.** This crosswalk distinguishes KCTCS standards, OCTC Fall 2026 operational interpretations, proposed Spring 2027 updates, and optional RSI coaching. No historical review outcomes or KOLA operational records should be changed on its basis. Only approved interpretations should be incorporated into public faculty guidance.
+> **Working material, not an approved review instrument.** This crosswalk distinguishes KCTCS standards, OCTC Fall 2026 operational interpretations, proposed Spring 2027 updates, and separate policy-backed RSI observations and coaching. No historical review outcomes or KOLA operational records should be changed on its basis. Only approved interpretations should be incorporated into public faculty guidance.
 
 ## Source and interpretation rules
 
 - Primary reference: Kim Calebs, *The KCTCS Essential Standards: A Quality Guide for Teaching Online*, Download Edition, November 2022; citations below are **printed pages** (PDF page number = printed page + 4). Standards list: printed pp. 7–9. The original manual is not reproduced in this public repository; consult the official [KCTCS Essential Standards SharePoint page](https://kctcs.sharepoint.com/sites/KCTCSOnline/SitePages/KCTCS-Essential-Standards.aspx) (sign-in may be required). Latest edition has **not** been independently confirmed.
 - Fall 2026 local evidence: *KOLA Course Review Form TEMPLATE Fall 2026*, *KOLA Workbook Fall 2026*, *KOLA Training PowerPoint 09162026*, and *KES Self-Review — QUICK Checklist* (accessed as source documents, not copied to repository).
 - **Official standard** = numbered KCTCS requirement. **OCTC interpretation** = local minimum-evidence practice from reviewer norming. **Proposed** = needs a dated local decision before operational use. **Good practice** = optional development suggestion, not a pass/fail requirement.
-- RSI is a **separate coaching lens**, not a twenty-second KES standard. Design clues are not proof of delivered regular and substantive interaction. Do not use RSI observations to change KES certification decisions. Verify federal and KCTCS/OCTC requirements before publishing compliance claims.
+- RSI is a mandatory distance education requirement under KCTCS Administrative Policy 3.7 (effective February 25, 2026), not a twenty-second KES standard. Section VII connects KOLA reviews to suggested improvements where interaction is lacking. See [RSI_FRAMEWORK.md](RSI_FRAMEWORK.md). Design clues are not proof of delivered regular and substantive interaction. Do not use RSI observations to change KES certification decisions. Verify federal and KCTCS/OCTC requirements before publishing compliance claims.
 - Reviews are sampled course observations, not evaluation of a faculty member's teaching competence. If access is unavailable, document it rather than guessing.
 
 ## Crosswalk: 21 standards
@@ -180,6 +180,9 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 **Decision or verification item:** Clarify application for publisher-managed assessments with restricted reviewer access.
 
+**November 30 working interpretation:** Subjectively graded assignments require a rubric or equivalent grading information proportionate to task complexity. A full-points note may suffice for a basic discussion; a research paper may need multiple criteria. Native Blackboard rubrics are optional. Clearly applicable shared syllabus guidelines suffice; colocating criteria with tasks is coaching. Do not routinely inspect individual subjective test questions; coach test-level expectations and defensible grading. Ask: Could you defend your grading? Would students know what successful work looks like?
+
+
 ### 3.5 — Assessment distributed across the course
 
 **Official intent (paraphrase):** Students have opportunities throughout the duration to check understanding and receive information about progress. **Guide:** printed pp. 69–70.
@@ -194,6 +197,9 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 **Decision or verification item:** Pending: reviewer prompts for short terms, mastery-based and publisher activities; avoid inventing a replacement numerical threshold.
 
+**November 30 working interpretation:** Retire the two-thirds rule. Begin with Gradebook flow, then inspect lower-stakes practice and feedback/guidance before higher-stakes tasks, including ungraded and publisher activities. Midterm and final alone without formative opportunities is NOT MET; exams supported by meaningful practice and feedback may meet. No new numerical quota. Automated feedback can support learning but does not independently establish RSI.
+
+
 ### 3.6 — Varied assessment approaches
 
 **Official intent (paraphrase):** The course uses more than one assessment type where appropriate to outcomes. **Guide:** printed pp. 73–74.
@@ -207,6 +213,9 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 **RSI coaching connection (not scored):** Facilitated assessments may support RSI; assessment variety alone does not prove RSI.
 
 **Decision or verification item:** None identified.
+
+**November 30 working interpretation:** Publisher homework, quizzes and exams may minimally meet when serving different assessment functions, even if automatically graded. Repeated chapter quizzes alone do not establish variety. No independent instructor-graded-work requirement. Coach authentic application and instructor feedback; avoid inferring instructor intent from automation.
+
 
 ## Learner support
 
@@ -224,6 +233,9 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 **Decision or verification item:** None identified.
 
+**November 30 working interpretation:** At minimum provide Blackboard navigation tips, including existing OCTC Student Resources; coach a course-specific tour, ideally captioned video. Preserve official course-orientation intent; check whether students can get started in the actual course.
+
+
 ### 4.4 — Findable instructor contact details
 
 **Official intent (paraphrase):** Students readily locate appropriate ways to contact instructor. **Guide:** printed pp. 87–88.
@@ -237,6 +249,9 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 **RSI coaching connection (not scored):** Contact details enable interaction but do not establish actual RSI.
 
 **Decision or verification item:** None identified.
+
+**November 30 working interpretation:** Contact information in syllabus suffices. Coach personal introduction, bio, photo and updated Blackboard profile where possible.
+
 
 ### 4.9 — Findable course and instructor policies
 
@@ -252,6 +267,9 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 **Decision or verification item:** None identified.
 
+**November 30 working interpretation:** Applicable policies in syllabus suffice. Coach reinforcement at point of need; avoid conflicting versions.
+
+
 ### 4.13 — Alternative file formats
 
 **Official intent (paraphrase):** Students can choose accessible file formats where needed. **Guide:** printed pp. 95–96.
@@ -265,6 +283,9 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 **RSI coaching connection (not scored):** No direct RSI determination.
 
 **Decision or verification item:** Confirm local automatic-MET shortcut remains technically and operationally justified for all course materials.
+
+**November 30 working interpretation:** Retain Ally Alternative Formats as local minimum shortcut when available. Coach awareness and verify exceptions where unavailable.
+
 
 ### 4.14 — Usability of lengthy materials
 
@@ -280,6 +301,9 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 **Decision or verification item:** Pending: confirm what counts as actionable timestamped transcript when timestamps are not clickable.
 
+**November 30 working interpretation:** Research before finalizing minimum. Make lengthy materials navigable, not necessarily shorter. Consider chapters, meaningful timestamped transcripts, viewing guides, searchable transcripts and learner control. Standard playback controls alone and nonclickable timestamps remain open. No universal video-length rule.
+
+
 ### 4.15 — Media optimized for web delivery
 
 **Official intent (paraphrase):** Media is delivered in a usable web-friendly form. **Guide:** printed pp. 103–104.
@@ -293,6 +317,9 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 **RSI coaching connection (not scored):** Recorded media alone is not RSI.
 
 **Decision or verification item:** None identified.
+
+**November 30 working interpretation:** YuJa, Blackboard Video Studio, YouTube and other usable web streaming options may meet; coach contextual embedding and accessible playback.
+
 
 ### 4.16 — Usable standard file types
 
@@ -308,6 +335,9 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 **Decision or verification item:** None identified.
 
+**November 30 working interpretation:** Microsoft 365 campus: prefer commonly available formats; Apple Pages is an example of unnecessary proprietary barrier. Discipline-required formats may need access instructions and software support.
+
+
 ### 4.17 — Links to required technology near tasks
 
 **Official intent (paraphrase):** Students can directly access the tools needed to complete a learning activity. **Guide:** printed pp. 111–112.
@@ -321,6 +351,9 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 **RSI coaching connection (not scored):** A conferencing or messaging link enables contact, but not actual RSI.
 
 **Decision or verification item:** None identified.
+
+**November 30 working interpretation:** Provide relevant tool access, instructions/tutorials and support for required technology (e.g., Padlet, Respondus, Connect). Dedicated publisher support module and centrally maintained OCTC Student Resources are useful patterns; link at point of need. Retain official tool-link expectation; exact centralized-only boundary not explicitly settled.
+
 
 ### 4.18 — During-course and after-course feedback
 
@@ -336,17 +369,20 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 **Decision or verification item:** Pending: decide whether a generic open feedback channel fully satisfies manual's 'instrument' requirement; verify post-course process.
 
+**November 30 working interpretation:** An accessible open discussion explicitly inviting feedback about course design/content during term minimally meets the during-course component; institutional end evaluation also needed. Generic contact information alone insufficient. Coach surveys, reflection journals, anonymous options and closing the loop while current students can benefit.
+
+
 ## Decision register — Spring 2027 (pending approval)
 
 | Item | Proposed disposition | Open decision | Status |
 | --- | --- | --- | --- |
 | 2.7 | Course-dependent participation expectations; explicit criteria and grade/completion impact for formally evaluated participation; shared evidence with 3.1. | Verify student resource link; incorporate into Spring norming. | Agreed in November 30 working discussion; not yet published |
-| 3.5 | Retire two-thirds-of-weeks test; consider Gradebook cadence and formative assessment opportunities across the course's actual duration. | Define defensible prompts for short-term, competency-based and publisher-supported courses. | Proposed; not approved |
+| 3.5 | Retire two-thirds-of-weeks test; consider Gradebook cadence and formative assessment opportunities across the course's actual duration. | Define defensible prompts for short-term, competency-based and publisher-supported courses. | Agreed working direction; not yet published |
 | 4.14 | Accept chaptering, navigable contents and meaningful timestamps, including transcript-based navigation. | Must timestamps be clickable, or does a clearly usable time index suffice? | Proposed; not approved |
-| 4.18 | Require an explicit invitation and usable mechanism during term, plus end-of-course channel; survey is stronger practice. | Does an open channel without structured question satisfy manual p. 115's ‘other instrument’? | Proposed; reconcile with manual |
+| 4.18 | Require an explicit invitation and usable mechanism during term, plus end-of-course channel; survey is stronger practice. | Explicitly designated open feedback discussion accepted as instrument; generic contact alone insufficient. | Agreed working direction; not yet published |
 | 1.14 / accessibility | At least 85% AND no red items in all OCTC courses; coach 90%+ and regular checks. | Verify tool behavior and isolated-defect scoring edge cases. | Local threshold confirmed November 30 |
 | 4.13 | Ally Alternative Formats normally covers file-type choice. | Confirm automatic-MET shortcut is appropriate where alternative formats are unavailable or incomplete. | Current local practice; verify |
-| RSI | Add separate voluntary reviewer coaching category: evidence observed / opportunity / not observable. | Confirm approved observation prompts, routing, and institutional policy basis. | Proposed pilot only |
+| RSI | Separate policy-backed observations: yes / limited / no evidence readily apparent / unable to determine. | Align with KOLA V2; clarify policy Sections IV/V wording. | Working design; implementation separate |
 
 ## Companion development notes — Categories 1–2
 
