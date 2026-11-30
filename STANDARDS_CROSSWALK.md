@@ -32,6 +32,8 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 **Decision or verification item:** Retain local expectation; ensure flexibility for non-modular designs.
 
+**November 30 working decision:** Distinguish approved course competencies (CLOs) from learning-segment objectives (LOs). Established publisher chapter objectives may provide sufficient evidence when appropriate and aligned; use informed judgment where access is limited, flag unfamiliar platforms or concerns for validation. No blanket publisher exemption. Coach faculty to provide context before redirecting students externally. Link to [CIM course administration](https://kctcs-next.courseleaf.com/courseadmin/) (user-supplied; access not verified). Optional AI workflow: use approved competencies, actual chapter objectives and assessments to draft concise student-facing objectives and an instructor alignment map; verify all outputs. Do not invent competencies. Measurability edge cases remain open.
+
 ### 1.4 — Manageable learning segments
 
 **Official intent (paraphrase):** Content is organized into navigable units rather than an undifferentiated collection. **Guide:** printed pp. 21–22.
@@ -45,6 +47,8 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 **RSI coaching connection (not scored):** Predictable segments may support recurring instructor presence; segmentation alone is not RSI.
 
 **Decision or verification item:** None identified.
+
+**November 30 working decision:** Organization by activity type can be legitimate, particularly in publisher-driven mathematics where retrieval and catching up matter. Publisher chapter/section segmentation may minimally meet the standard without a duplicate Blackboard roadmap; use informed judgment for familiar platforms and flag unfamiliar ones or concerns. Coach a meaningful roadmap overlay where helpful, preserving existing architecture. Course-level versus content-level chunking edge cases remain open.
 
 ### 1.8 — Purpose and alignment of learning activities
 
@@ -60,6 +64,8 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 **Decision or verification item:** Distinguish explanation from alignment: wording must actually connect work to learning.
 
+**November 30 working decision:** A meaningful sentence explaining relevance may suffice; no required heading. Coach “Why It Matters” as one option, including disciplinary, professional or personal relevance. Assignment-level purpose as sole evidence across a course remains an open edge case.
+
 ### 1.9 — Guidance for working with course content
 
 **Official intent (paraphrase):** Students understand what to do with materials and how to proceed. **Guide:** printed pp. 29–30.
@@ -73,6 +79,8 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 **RSI coaching connection (not scored):** Opportunities for content-related questions and timely instructor responses may complement instructions.
 
 **Decision or verification item:** None identified.
+
+**November 30 working decision:** A sufficiently informative calendar or well-developed weekly announcements that remain available throughout the term may meet the standard. Deadlines alone are insufficient without other guidance. Coach a predictable persistent home for instructions and announcements that reinforce rather than replace it. Suggested overview: What You'll Learn (1.1), What You'll Do (1.9), Why It Matters (1.8); headings and format are optional.
 
 ### 1.13 — Accessible alternatives and assistive processes
 
@@ -88,6 +96,8 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 **Decision or verification item:** Clarify consistent sampling of third-party required media and exceptions.
 
+**November 30 practice observation:** Missing transcription is now uncommon locally. Coach accuracy of automatic captions/transcripts, especially technical and safety vocabulary; sample rather than require full viewing of every recording. Verify appropriate alternatives for the actual media; third-party sampling details remain open.
+
 ### 1.14 — Assistive-technology-readable course files
 
 **Official intent (paraphrase):** Documents, slides and PDFs expose real text and meaningful structure. **Guide:** printed pp. 37–38.
@@ -101,6 +111,8 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 **RSI coaching connection (not scored):** No direct RSI determination.
 
 **Decision or verification item:** Verify current Ally scoring convention and institutional applicability.
+
+**November 30 confirmed local threshold:** All OCTC courses: overall Ally score at least 85% AND no red items. Coach toward 90% or higher, not a higher passing threshold. Start reviews at Blackboard Books & Tools → Ally Accessibility Report. Check regularly, especially after uploads, course copies and before term/review; weekly is an optional habit. A low score with multiple severe issues often warrants NOT MET findings on other applicable standards based on actual evidence, not automatic cascading failure. Reviewers identify and document, not remediate; validator may make isolated quick fixes at discretion. Systemic issues warrant faculty remediation/coaching. Priority issues: non-OCR scanned PDFs; Word files without native Title/Heading 1 and logical heading styles, table header rows or image alternatives; PowerPoint files without native layouts, title/content placeholders, meaningful slide titles, reading order or image alternatives. Coach source-first repair, OCR, tags, language, title, reading order and complex image descriptions; OCR alone is not accessibility. Blackboard remediation features and Ally detection details require current verification. External AI can assist extraction, reconstruction and descriptions; verify content, structure and assistive access, protect restricted information. Isolated-defect scoring edge cases remain open.
 
 ### 1.15 — Multiple ways to engage with materials
 
@@ -116,6 +128,8 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 **Decision or verification item:** Retain alignment with official wording without endorsing unsupported learning-styles claims.
 
+**November 30 practice observation:** Look for meaningful variation in instructional representation, not assignment variety or learning styles. Familiar publisher platforms may offer varied representations; a dynamic interface alone is not proof. Use informed judgment and flag concerns when access is limited. No arbitrary format count. Whether text-only materials with different explanations suffice remains open.
+
 ### 1.16 — Universally accessible design choices
 
 **Official intent (paraphrase):** Visual and media design considers legibility, controls, alt text and non-color cues. **Guide:** printed pp. 45–46.
@@ -129,6 +143,8 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 **RSI coaching connection (not scored):** No direct RSI determination.
 
 **Decision or verification item:** Verify examples against current accessibility rules before publishing.
+
+**November 30 practice observation:** Approach through universal design; contrast is a frequent issue, especially in PowerPoint. Ally can flag contrast that passes Colour Contrast Analyser (CCA) in local experience. Investigate actual foreground/background, text size and rendering; refer discrepancies for validation rather than assuming either tool is definitive. The Ally threshold remains unchanged. Coach readable typography, native structures, restrained palettes, non-color cues and meaningful image alternatives. Isolated missing-alt-text scoring remains open.
 
 ## Interaction and collaboration
 
@@ -145,6 +161,8 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 **RSI coaching connection (not scored):** Useful place to coach instructor-facilitated discourse, not to infer RSI from a rubric.
 
 **Decision or verification item:** Decision pending: revised local interpretation; clarify how to mark courses with no graded participation and expected ungraded participation.
+
+**November 30 agreed Spring 2027 working interpretation:** Ask what participation means in this course, what successful participation looks like, and how expectations are communicated. General course engagement can be supported by institutional guidance; activity-specific participation needs clear instructions; formally evaluated or required participation (clinical/observation hours, attendance, professionalism, service learning) requires explicit requirements, documentation/measurement, evaluation criteria, grade or completion impact and consequences of unmet requirements. A rubric, policy, checklist or equivalent may suffice. General guidance alone cannot replace course-specific consequential requirements. No applicable participation activity: MET; do not invent one. Ungraded applicable participation still needs clear expectations. Missing applicable expectations or formal grading implications: NOT MET. Shared evidence with 3.1 is acceptable. [OCTC Student Resources](https://octc-instructional-design.github.io/Bb_Start_Here/student-resources.html) is a user-identified potential supporting resource; verify its content and availability before publication. RSI coaching: what students can expect from instructor engagement, separate from scoring.
 
 ## Assessment
 
@@ -322,13 +340,22 @@ Each entry provides the standard's **topic in our words** (not verbatim authorit
 
 | Item | Proposed disposition | Open decision | Status |
 | --- | --- | --- | --- |
-| 2.7 | Examine participation in discussions, group work and other applicable activities; accept evidence shared with 3.1. | How should reviewers handle ungraded participation versus no participation expectations? | Proposed; not approved |
+| 2.7 | Course-dependent participation expectations; explicit criteria and grade/completion impact for formally evaluated participation; shared evidence with 3.1. | Verify student resource link; incorporate into Spring norming. | Agreed in November 30 working discussion; not yet published |
 | 3.5 | Retire two-thirds-of-weeks test; consider Gradebook cadence and formative assessment opportunities across the course's actual duration. | Define defensible prompts for short-term, competency-based and publisher-supported courses. | Proposed; not approved |
 | 4.14 | Accept chaptering, navigable contents and meaningful timestamps, including transcript-based navigation. | Must timestamps be clickable, or does a clearly usable time index suffice? | Proposed; not approved |
 | 4.18 | Require an explicit invitation and usable mechanism during term, plus end-of-course channel; survey is stronger practice. | Does an open channel without structured question satisfy manual p. 115's ‘other instrument’? | Proposed; reconcile with manual |
-| 1.14 / accessibility | Apply local minimum of Ally 85% and no red indicators; review severe file defects. | Confirm threshold, score display and exceptions in current local process. | Current local practice; verify wording |
+| 1.14 / accessibility | At least 85% AND no red items in all OCTC courses; coach 90%+ and regular checks. | Verify tool behavior and isolated-defect scoring edge cases. | Local threshold confirmed November 30 |
 | 4.13 | Ally Alternative Formats normally covers file-type choice. | Confirm automatic-MET shortcut is appropriate where alternative formats are unavailable or incomplete. | Current local practice; verify |
 | RSI | Add separate voluntary reviewer coaching category: evidence observed / opportunity / not observable. | Confirm approved observation prompts, routing, and institutional policy basis. | Proposed pilot only |
+
+## Companion development notes — Categories 1–2
+
+- Review for minimum; coach for good design. Function over format, evidence over preference. Keep official criteria, local interpretations, coaching and RSI distinct.
+- Concise at the surface, comprehensive within reach. Use progressive disclosure, whitespace and shared resources; avoid visual overload. Suggested entry points: Explore Standards, Find a Solution, Strengthen My Practice.
+- Standard pages: Understanding / Meeting / Beyond. Offer simple, reuse-first, alternative and advanced solutions; optional AI prompts at point of need. No mandated module template.
+- Hidden COURSE ADMINISTRATION folder: optional architecture/rationale, evidence map, publisher notes, alignment and RSI plan, readiness and improvement log. AI guided interview may help draft it; hidden documentation never substitutes for student-facing evidence. Verify reviewer access.
+- Shared accessibility hub: Ally-first workflow, Word and PowerPoint quick guides and starter templates, PDF repair-or-replace decision guide, AI-assisted remediation, visual design/contrast troubleshooting, alt text, captions and varied representation. Prioritize actual recurring local issues. Reuse guidance in readiness and maintenance resources.
+- AI workflows must use actual source materials, avoid invented details, protect student/restricted information and require instructor verification. Templates and resource architecture are development proposals, not review requirements.
 
 ## Editorial and operational safeguards
 
