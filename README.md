@@ -21,4 +21,6 @@ This is the working home for OCTC's KES in Practice companion: a collegial resou
 
 This companion is a **resource site**, not the KOLA review application or the Notion review-management database. Changes here should not alter either workflow system.
 
-> **Status:** Initial repository and content plan. A public GitHub Pages website has not yet been published or verified.
+> **Status:** Initial repository and content plan. GitHub Pages configured; deployment not independently verified.
+
+**Public ebook:** [Open KES in Practice](https://octc-instructional-design.github.io/octc-kes-companion/)
